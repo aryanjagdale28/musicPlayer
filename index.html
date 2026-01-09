@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="player-container">
+        <div class="album-art" id="albumArt"></div>
+        
+        <div class="song-info">
+            <div class="song-title" id="songTitle">Select a Song</div>
+            <div class="song-artist" id="songArtist">Unknown Artist</div>
+            
+            <div class="progress-container" id="progressContainer">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            
+            <div class="time-info">
+                <span id="currentTime">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+            
+            <div class="controls">
+                <button class="control-btn" id="prevBtn" title="Previous">⏮️</button>
+                <button class="control-btn play-pause-btn" id="playPauseBtn" title="Play">▶️</button>
+                <button class="control-btn" id="nextBtn" title="Next">⏭️</button>
+            </div>
+        </div>
+
+        <div class="volume-container">
+            <span class="volume-icon" id="volumeIcon">🔊</span>
+            <div class="volume-slider" id="volumeSlider">
+                <div class="volume-level" id="volumeLevel"></div>
+            </div>
+        </div>
+
+        <div class="features">
+            <button class="feature-btn" id="shuffleBtn" title="Shuffle">🔀</button>
+            <button class="feature-btn" id="repeatBtn" title="Repeat">🔁</button>
+            <button class="feature-btn" id="autoplayBtn" title="Autoplay">⏯️</button>
+        </div>
+
+        <div class="playlist-toggle" id="playlistToggle">
+            📋 Playlist ▼
+        </div>
+        
+        <div class="playlist" id="playlist"></div>
+    </div>
+
+    <audio id="audioPlayer"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
